@@ -409,7 +409,7 @@ elif page == "🔍 Employee Risk Profiles":
                    subset=["RiskCategory"])
             .map(lambda v:"color:#EF4444;font-weight:700" if v=="Yes" else "",
                       subset=["OverTime"]))
-        st.dataframe(styled, width='stretch', height=440)
+        st.dataframe(styled, use_container_width=True, height=440)
 
         hr = fdf[fdf["RiskCategory"]=="High"]
         s1,s2,s3,s4 = st.columns(4)
