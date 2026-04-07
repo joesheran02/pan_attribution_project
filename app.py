@@ -589,7 +589,7 @@ elif page == "🤖 Model Intelligence":
         st.plotly_chart(fig_r, width='stretch')
 
         mdf=pd.DataFrame([{"Model":k,**{m:v for m,v in vals.items() if m!="CM"}} for k,vals in pipe["results"].items()])
-        st.dataframe(mdf.style.highlight_max(subset=metrics_list,color="#0A2A10"),width='stretch',hide_index=True)
+        st.dataframe(mdf.style.highlight_max(subset=metrics_list, color="#0A2A10"),use_container_width=True, hide_index=True)
         bst=pipe["results"][pipe["best_name"]]
         st.markdown(f"""<div class="banner">✅ <strong>{pipe['best_name']}</strong> selected as production model — AUC <strong>{bst['AUC']}</strong> · Recall <strong>{bst['Recall']}</strong> · F1 <strong>{bst['F1']}</strong></div>""",unsafe_allow_html=True)
 
