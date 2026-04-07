@@ -564,7 +564,7 @@ elif page == "🏢 Department Analytics":
         Avg_Job_Sat    =("JobSatisfaction",lambda x:f"{x.mean():.2f}"),
     ).reset_index())
     summary.columns=["Job Role","Headcount","High Risk","Avg Risk %","Avg Income","OT Rate","Avg Job Sat."]
-    st.dataframe(summary, width='stretch', hide_index=True)
+    st.dataframe(summary, use_container_width=True, hide_index=True)
 
 # ═════════════════════════════════════════════════════════════
 #  PAGE 4 — MODEL INTELLIGENCE
