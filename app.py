@@ -734,7 +734,7 @@ elif page == "🔮 What-If Simulator":
               <div style="font-size:.83rem;font-weight:600;">{action}</div>
               <div style="font-size:.73rem;color:var(--muted);margin-top:.1rem;">{desc}</div></div>""",unsafe_allow_html=True)
 
-        st.markdown("<br>**📊 Intervention Scenario Comparison**")
+        st.markdown("📊 Intervention Scenario Comparison**")
         base=prob_w*100
         sc_df=pd.DataFrame({
             "Scenario":["Current Profile","Remove Overtime" if w_ot=="Yes" else "No OT Change",
