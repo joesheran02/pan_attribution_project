@@ -407,7 +407,7 @@ elif page == "🔍 Employee Risk Profiles":
                                 else "background-color:#3A2800;color:#FFB547" if v=="Medium"
                                 else "background-color:#072420;color:#0FD47B" for v in col],
                    subset=["RiskCategory"])
-            .applymap(lambda v:"color:#EF4444;font-weight:700" if v=="Yes" else "",
+            .map(lambda v:"color:#EF4444;font-weight:700" if v=="Yes" else "",
                       subset=["OverTime"]))
         st.dataframe(styled, width='stretch', height=440)
 
