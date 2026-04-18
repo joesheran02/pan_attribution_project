@@ -1,0 +1,3 @@
+# Ignore HTML and Word files
+*.html
+*.docx
