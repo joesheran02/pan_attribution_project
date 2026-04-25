@@ -68,7 +68,7 @@ attrition_app/
 
 ## 📊 Dataset
 
-The app uses a **synthetically generated** IBM HR-style dataset (1,200 employees).  
+The app uses Palo Alto Networks provided dataset (1,200 employees).  
 To use your own CSV, replace `generate_data()` with `pd.read_csv("your_file.csv")`.
 
 ---
